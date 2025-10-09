@@ -1,19 +1,23 @@
 {
   "name": "git_mcp",
   "version": "1.0.0",
+  "type": "module",
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tsc",
+    "dev": "tsx src/github-mcp-server.ts",
+    "start": "node dist/github-mcp-server.js",
+    "test": "echo \"Run with: npm run dev\""
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.19.1",
     "@octokit/rest": "^22.0.0",
-    "dotenv": "^17.2.3"
+    "dotenv": "^17.2.3",
+    "zod": "^3.22.4"
   },
   "devDependencies": {
     "@types/node": "^24.7.0",
